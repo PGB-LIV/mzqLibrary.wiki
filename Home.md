@@ -48,14 +48,14 @@ The mzqViewer can perform some statistic routines (e.g. heat map) based on R lan
 1. Install JRI 
 
     Run install.packages('rJava') either in R GUI or command line to install the rJava library (rJava and JRI used to be separated library. JRI is now bundled in rJava). To locate JRI folder installed with rJava, use system.file("jri",package="rJava") in R
-https://mzq-lib.googlecode.com/svn/trunk/src/images/install_rJava.png' align='center' height='400' />
+<img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/install_rJava.png' height='600' />
 
 1. Find out if the PC is 32 bit or 64 bit. 
     http://windows.microsoft.com/en-GB/windows7/find-out-32-or-64-bit
 
 1. Set up environment variables (Windows only). Add the path to R.dll and jri.dll into the system variable 'Path' (see figures below). For example, on a 64 bit PC, the R.dll is in folder 'C:\Program Files\R-3.1\bin\x64' and jri.dll is in folder 'C:\Program Files\R-3.1\library\rJava\jri\x64' or 'C:\Users\myusrname\Documents\R\win-library\3.1\rJava\jri\x64', then adds these two paths into the 'Path' variable, separated by semicolon. On a 32 bit PC, the dll files are in a folder with name "i386" instead of "x64".
-https://mzq-lib.googlecode.com/svn/trunk/src/images/mzqLibrary-set-up-1.png' align='center' height='360' /> https://mzq-lib.googlecode.com/svn/trunk/src/images/mzqLibrary-set-up-2.png' align='center' height='360' />
-https://mzq-lib.googlecode.com/svn/trunk/src/images/mzqLibrary-set-up-3.png' />
+<img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-1.png' height='500' /> <img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-2.png' height='500' />
+<img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-3.png' />
 
 ### FAQ
 
