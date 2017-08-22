@@ -56,7 +56,7 @@ The mzqViewer can perform some statistic routines (e.g. heat map) based on R lan
 1. Set up environment variables (Windows only). Add the path to R.dll and jri.dll into the system variable 'Path' (see figures below). For example, on a 64 bit PC, the R.dll is in folder 'C:\Program Files\R-3.1\bin\x64' and jri.dll is in folder 'C:\Program Files\R-3.1\library\rJava\jri\x64' or 'C:\Users\myusrname\Documents\R\win-library\3.1\rJava\jri\x64', then adds these two paths into the 'Path' variable, separated by semicolon. On a 32 bit PC, the dll files are in a folder with name "i386" instead of "x64".
 
 
-<img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-1.png' align='center' height='340' /> <img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-2.png' align='center' height='340' />
+<img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-1.png' align='center' height='400' /> <img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-2.png' align='center' height='400' />
 <img src='https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/mzqLibrary-set-up-3.png' />
 
 ### FAQ
