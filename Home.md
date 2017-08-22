@@ -1,4 +1,4 @@
-###What is mzqLibrary/mzqViewer
+### What is mzqLibrary/mzqViewer
 
 [mzQuantML](http://www.psidev.info/mzquantml) is an XML-based format that captures extensive information from quantitative proteomics experiments. The mzqLibrary project intends to develop a set of easy-to-use post-processing APIs/applications to facilitate utilizing the standard in the field.
 
@@ -10,7 +10,7 @@ The mzqLibrary command line GUI can be initialised from mzqViewer menu and perfo
 
 Before running mzqViewer, please follow the step below in **How to run mzqViewer with R**.
 
-###How to use mzqLibrary
+### How to use mzqLibrary
 
 To run the mzqLibrary from the command line, the following command structure and order must be used:
 java -jar "path_to_jar\mzqLibrary-[version].jar" FUNCTION INPUT_FILE OUTPUT_FILE PARAMS
@@ -19,7 +19,7 @@ where FUNCTION(s) are listed in Summary Table
 
 For more detail of using mzqLibrary, please download the user guide [![User guide](https://github.com/PGB-LIV/mzqLibrary/blob/master/src/images/user_guide.png?raw=true)](https://github.com/PGB-LIV/mzqLibrary/blob/master/documentation/MzqLibraryUserGuide.docx?raw=true).
 
-###How to use mzqLibrary demo file
+### How to use mzqLibrary demo file
 
 We have provide a batch file to demonstrate how to use mzqLibrary routines from command line. The file name is mzqLibrary-demo.bat in the unzipped download file.
 
@@ -27,7 +27,7 @@ The batch file includes a pipeline build from a series of mzqLibrary routines to
 
 To help user verify their output, we uploaded our results from the batch pipeline to mzqLibrary-1.0-beta-DemoOutputs.zip.
 
-###How to run mzqViewer with R
+### How to run mzqViewer with R
 
 Minimum requirements:
 * Java 8 Runtime Environment
@@ -57,7 +57,7 @@ https://mzq-lib.googlecode.com/svn/trunk/src/images/install_rJava.png' align='ce
 https://mzq-lib.googlecode.com/svn/trunk/src/images/mzqLibrary-set-up-1.png' align='center' height='360' /> https://mzq-lib.googlecode.com/svn/trunk/src/images/mzqLibrary-set-up-2.png' align='center' height='360' />
 https://mzq-lib.googlecode.com/svn/trunk/src/images/mzqLibrary-set-up-3.png' />
 
-###FAQ
+### FAQ
 
 **1. Q: What happens when I click 'mzqViewer-1.0.bat' and see the following error messages?**
 
